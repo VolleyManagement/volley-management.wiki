@@ -7,7 +7,22 @@ This wiki describes information about Volley Management project.
 
 The goal of the project is to provide easy and convenient way to manage Volleyball tournаments.
 Main features are:
-    - Scheduling games
-    - Reporting results
-    - Managing teams
-    - Exposing data over HTTP JSON API
+
+* Scheduling games
+* Reporting results
+* Managing teams
+* Exposing data over HTTP JSON API
+
+Supporting features are Tournament management, Player management, Game statistics.
+
+## Where to start
+
+See [Contribution Guidelines](https://github.com/VolleyManagement/volley-management/blob/master/CONTRIBUTING.md) as a good starting point with repository
+
+## Requirements
+
+We try to be effective about documenting our requirements. Here are couple of places which could help you get started with product features:
+
+1. Domain model diagram (🚧 To be Added)
+2. Feature tests (🚧 Link to be Added)
+3. Unit tests (🚧 Link to be Added)
