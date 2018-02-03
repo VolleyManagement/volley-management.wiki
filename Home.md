@@ -26,3 +26,7 @@ We try to be effective about documenting our requirements. Here are couple of pl
 1. Domain model diagram (🚧 To be Added)
 2. Feature tests (🚧 Link to be Added)
 3. Unit tests (🚧 Link to be Added)
+
+## Suggestions/improvements/bugs in the wiki
+
+In case you notice any inconsistencies or have some ideas how to improve this wiki we will greatly appreciate your feedback. Please log an issue into the [issue tracker](https://github.com/VolleyManagement/volley-management/issues). Thank you in advance!
