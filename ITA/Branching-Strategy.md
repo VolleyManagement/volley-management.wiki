@@ -15,7 +15,7 @@ Branching strategy has been selected to meet following goals:
 
 1. For each story create a branch with corresponding name.
 2. For each task create a branch with corresponding name. (can be omitted if story has no tasks)
-3. When work on task complete PR to story branch should be created.
+3. When work on task complete PR to story branch should be created. Tasks should be small so PR can be reviewed faster.
 4. After PR approved branch is merged and deleted.
 5. When all tasks are complete PR to *master* is created.
 6. After PR is approved it is merged and story branch is deleted.
