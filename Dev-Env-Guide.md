@@ -20,7 +20,29 @@ TBD
 
 ### App Secrets
 
+We integrate with a couple of external systems. In order to support development environment you have to obtain appropriate credentials and deploy it locally.
+
+In order to avoid sensitive information disclosure we store secrets outside of repository.
+
+**IMPORTANT:** DO NOT COMMIT ANY ACCESS KEYS/PASWWORDS/ETC INTO SOURCE CONTROL. ESPECIALLY PUBLIC REPOS.
+
+First of all you have to create file to store values. Copy [template](https://github.com/VolleyManagement/volley-management/blob/master/dev-env/AppSettingsSecrets-template.config) file into folder one level above root repository. See WebConfig.xml configuration in VolleyManagement.UI project as a guide.
+
+#### Google OAuth
+
+1. Follow next steps to create credentials
+   1. Enter `https://localhost:44300` as Authorized JavaScript origins
+   2. Enter `https://localhost:44300/signin-google` as Authorized redirect URIs
+2. Google will generate 2 values: Client Id and Client Secret.
+3. Add those as values into config file with following keys: `GoogleClientId` and `GoogleClientSecret`
+
+#### reCaptcha
+
 TBD
+
+#### SendGrid
+
+We use SendGrid for production. For development there is service which writes email to the debug log.
 
 ### Cake build
 
