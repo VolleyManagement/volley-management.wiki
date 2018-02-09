@@ -30,7 +30,7 @@ First of all you have to create file to store values. Copy [template](https://gi
 
 #### Google OAuth
 
-1. Follow next steps to create credentials
+1. Follow next [steps](https://developers.google.com/youtube/analytics/registering_an_application#Create_OAuth2_Tokens) to create credentials
    1. Enter `https://localhost:44300` as Authorized JavaScript origins
    2. Enter `https://localhost:44300/signin-google` as Authorized redirect URIs
 2. Google will generate 2 values: Client Id and Client Secret.
