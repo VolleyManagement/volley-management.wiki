@@ -16,6 +16,20 @@ Have to mention SQL server, local IIS
 
 TBD
 
+#### Local JSON metadata for VOU integration development
+
+VOU integration uses JSON files which contain metadata about what information to display. In production we use Azure Blob Storage to serve those files.
+
+In order to support development workflow you could configure local environment to help you.
+
+1. Install Azure Storage Emulator. [Dwonload link](https://go.microsoft.com/fwlink/?linkid=717179&clcid=0x409)
+2. Install Azure Storage Explorer. [Download link](https://azure.microsoft.com/en-us/features/storage-explorer/)
+3. Create blob container named "volleymanagement".
+4. Upload metadata files into it.
+5. Profit!
+
+**Note:** Check out `environment.json` inside WebClient to check if your path matches. Or if you want to deviate from defaults.
+
 ## Supporting
 
 ### App Secrets
@@ -24,7 +38,7 @@ We integrate with a couple of external systems. In order to support development 
 
 In order to avoid sensitive information disclosure we store secrets outside of repository.
 
-**IMPORTANT:** DO NOT COMMIT ANY ACCESS KEYS/PASWWORDS/ETC INTO SOURCE CONTROL. ESPECIALLY PUBLIC REPOS.
+**IMPORTANT:** DO NOT COMMIT ANY ACCESS KEYS/PASSWORDS/ETC INTO SOURCE CONTROL. ESPECIALLY PUBLIC REPOS.
 
 First of all you have to create file to store values. Copy [template](https://github.com/VolleyManagement/volley-management/blob/master/dev-env/AppSettingsSecrets-template.config) file into folder one level above root repository. See WebConfig.xml configuration in VolleyManagement.UI project as a guide.
 
