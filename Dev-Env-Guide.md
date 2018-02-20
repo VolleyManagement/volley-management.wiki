@@ -70,7 +70,21 @@ First of all you have to create file to store values. Copy [template](https://gi
 
 #### reCaptcha
 
-TBD
+1. Log into your Google account.
+
+2. Go to [reCAPTCHA](https://www.google.com/recaptcha) click on 'Get reCAPTCHA'.
+
+3. Choose the type of reCAPTCHA. Select 'reCAPTCHA V2'. Add 'localhost' into Domains.
+
+4. Click "Register"
+
+5. Save Site key and Secret key
+
+6. Click "Save Changes"
+
+7. Open AppSettingsSecrets.config in editor.
+
+8. Add those as values into config file with following keys: `RecaptchaSiteKey` and `RecaptchaSecretKey`
 
 #### SendGrid
 
