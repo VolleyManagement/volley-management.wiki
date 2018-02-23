@@ -11,16 +11,18 @@ Branching strategy has been selected to meet following goals:
 
 ## Strategy
 
-### Story workflow (issues with tag "type:feature", "type:enhancement")
+### General workflow
 
-1. For each story create a branch with corresponding name.
-2. For each task create a branch with corresponding name. (can be omitted if story has no tasks)
+1. For each issue create a branch with corresponding name.
+2. For each subtask create a branch with corresponding name.
 3. When work on task complete PR to story branch should be created. Tasks should be small so PR can be reviewed faster.
 4. After PR approved branch is merged and deleted.
-5. When all tasks are complete PR to *master* is created.
+5. When all tasks are complete PR to `master` is created.
 6. After PR is approved it is merged and story branch is deleted.
 
-### Bug/Defect workflow (issues with tag "type:bug")
+### Simple issue workflow
+
+*Note:* Should be used for issues with single development subtask, like `bug`
 
 1. Create a branch.
 2. After defect is fixed PR is created to merge into *master*
