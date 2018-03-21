@@ -2,7 +2,7 @@
 
 This page navigates through main engineering practices we would like to stick to:
 
-[[Design Guidelines|DesignGuidelines/DesignGuidelines]]
+[[Design Guidelines|DesignGuidelines\Design-Guidelines]]
 
 [[Test Automation strategy|Test-Automation-Strategy]]
 
