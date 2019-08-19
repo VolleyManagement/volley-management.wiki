@@ -10,5 +10,5 @@ At the same time branch policy is configured to prevent merge until Azure Pipeli
 To keep PRs working and CI running for PRs next steps should be followed.
 
 1. After PR is created high-level review is performed to check for changes into `azure-pipelines.yml` or `build/*` files.
-2. if no changes present - add a PR comment with the following command `/AzurePipelines run`. See [documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers)
+2. if no changes present - add a PR comment with the following command `/azp run`. See [documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers)
 3. if there are changes carefully review them and see if they remove some preconditions or checks and potentially lead to deployment. Otherwise, run a pipeline through a comment.
