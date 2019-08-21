@@ -29,6 +29,8 @@ We try to be effective about documenting our requirements. Here are couple of pl
 
 ## Architecture
 
+[Architectural Decision Record Log](https://github.com/VolleyManagement/volley-management/blob/master/docs/adr/index.md)
+
 [[Architectural Drivers|Architectural-Drivers]]
 
 ## Suggestions/improvements/bugs in the wiki
