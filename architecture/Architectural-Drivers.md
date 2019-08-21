@@ -34,6 +34,8 @@ High-level feature breakdown
 
 Event model with domains described [here](https://miro.com/app/board/o9J_kxWO_dQ=/).
 
+[[img_vm_event.model.png]]
+
 ## Quality Attributes
 
 ### QA-1 [Availability] System should be available 99.5% of the time
