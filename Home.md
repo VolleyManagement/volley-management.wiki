@@ -3,9 +3,9 @@
 Welcome to our wiki!
 This wiki describes information about Volley Management project.
 
-## Volley Manаgement
+## Volley Management
 
-The goal of the project is to provide easy and convenient way to manage Volleyball tournаments.
+The goal of the project is to provide easy and convenient way to manage Volleyball tournaments.
 Main features are:
 
 * Scheduling games
@@ -23,9 +23,13 @@ See [Contribution Guidelines](https://github.com/VolleyManagement/volley-managem
 
 We try to be effective about documenting our requirements. Here are couple of places which could help you get started with product features:
 
-1. Domain model diagram (🚧 To be Added)
+1. Domain model [diagram](https://miro.com/app/board/o9J_kxWO_dQ=/)
 2. Feature tests (🚧 Link to be Added)
 3. Unit tests (🚧 Link to be Added)
+
+## Architecture
+
+[[Architectural Drivers|Architectural-Drivers]]
 
 ## Suggestions/improvements/bugs in the wiki
 
