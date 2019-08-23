@@ -22,3 +22,31 @@ VolleyManagement system consists of three main parts.
 2. VolleyManagement.SPA - Provides user interface for users to interact with. Calls API.
 
 3. DB - Azure Table Storage persistence layer.
+
+### Principles for highly composable architecture
+
+First step - read this [article](https://herbertograca.com/2019/06/05/reflecting-architecture-and-domain-in-code)
+
+This article describes common principles on how to build a flexible architecture.
+
+It will address [[QA-10|Architectural-Drivers#qa-10-modifiability-system-should-be-able-to-integrate-completely-different-user-interface-within-1-month-of-development-effort]]. Which will allow us to run experiments with different technologies.
+
+### VolleyManagement.API
+
+[[img_vm_api_component_diagram.png]]
+
+Package naming scheme:
+
+> VolleyManagement.\<Part>.\<Module>[.\<SubModule>]
+
+where:
+
+* Part - is one of `Client`, `Domain` or `Infrastructure`
+* Module - Functional module or Bounded context name it addresses
+* SubModule - _[optional]_ additional level to address specific concerns
+
+Examples: see diagram above
+
+### VolleyManagement.SPA
+
+No specific design yet.
