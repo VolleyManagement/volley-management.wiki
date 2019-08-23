@@ -61,3 +61,7 @@ excluding login
 ### QA-9 [Observability] System should detect SLA degradation within 10 minutes
 
 #### QA-9-1 Logs should be available for monitoring within 5 minutes after event occurred
+
+#### QA-10 [Modifiability] System should be able to integrate completely different user interface within 1 month of development effort
+
+Excluding effort for developing new interface itself.

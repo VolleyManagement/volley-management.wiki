@@ -10,3 +10,7 @@ Volley Management system addresses needs of two major consumers.
 
 💻 volley.org.ua site will be using system to read current standings and schedule in order to display it in embedded way.
 Other sites might potentially use it the same way.
+
+## Solution Decomposition
+
+[[img_vm_container_diagram.png]]
