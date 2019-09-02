@@ -6,13 +6,17 @@ This page describes all required steps you need to perform to get you up and run
 
 ## Product
 
-### Backend
+### API
 
 TBD
 
-Have to mention SQL server, local IIS
-
 ### Frontend
+
+## API Tests
+
+Project uses [Karate](https://github.com/intuit/karate) to test API.
+
+In order to run tests you need latest Java installed. JRE is sufficient.
 
 ## Angular development environment setup
 
@@ -60,42 +64,6 @@ We integrate with a couple of external systems. In order to support development 
 In order to avoid sensitive information disclosure we store secrets outside of repository.
 
 **IMPORTANT:** DO NOT COMMIT ANY ACCESS KEYS/PASSWORDS/ETC INTO SOURCE CONTROL. ESPECIALLY PUBLIC REPOS.
-
-First of all you have to create file to store values. Copy [template](https://github.com/VolleyManagement/volley-management/blob/master/dev-env/AppSettingsSecrets-template.config) file into folder one level above root repository. See WebConfig.xml configuration in VolleyManagement.UI project as a guide.
-
-#### Google OAuth
-
-1. Follow next [steps](https://developers.google.com/youtube/analytics/registering_an_application#Create_OAuth2_Tokens) to create credentials
-   1. Enter `https://localhost:44300` as Authorized JavaScript origins
-   2. Enter `https://localhost:44300/signin-google` as Authorized redirect URIs
-2. Google will generate 2 values: Client Id and Client Secret.
-3. Add those as values into config file with following keys: `GoogleClientId` and `GoogleClientSecret`
-
-#### reCaptcha
-
-1. Log into your Google account.
-
-2. Go to [reCAPTCHA](https://www.google.com/recaptcha) click on 'Get reCAPTCHA'.
-
-3. Choose the type of reCAPTCHA. Select 'reCAPTCHA V2'. Add 'localhost' into Domains.
-
-4. Click "Register"
-
-5. Save Site key and Secret key
-
-6. Click "Save Changes"
-
-7. Open AppSettingsSecrets.config in editor.
-
-8. Add those as values into config file with following keys: `RecaptchaSiteKey` and `RecaptchaSecretKey`
-
-#### SendGrid
-
-We use SendGrid for production. For development there is service which writes email to the debug log.
-
-### Cake build
-
-TBD
 
 ### SonarLint
 
