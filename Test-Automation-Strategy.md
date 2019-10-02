@@ -1,4 +1,4 @@
-# Test Automation Strategy
+# 🚧[Outdated]🚧 Test Automation Strategy 
 
 This page describes our approach to test automation. Main questions we are trying to address here:
 

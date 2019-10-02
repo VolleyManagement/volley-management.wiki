@@ -1,13 +1,38 @@
-# Unit Testing
+# 🚧[Outdated]🚧 Unit Testing
 
-## Back-End
+## Unit + Integration Tests
 
-+ All UnitTests should be placed in VolleyManagement.UnitTests project.
-+ Each Unit Test should be placed in corresponding file at following location: **\[Layer]/\[ClassName]Tests**.
-    e.g. *Application/TournamentsAppServiceTests*
-+ Each tests should follow **\[UnitOfWork]\_\[StateUnderTest]\_\[ExpectedBehavior]** convention.
-    e.g. *Create\_MissingName\_ThrowsValidationException*.
-    More here: [http://osherove.com/blog/2005/4/3/naming-standards-for-unit-tests.html](http://osherove.com/blog/2005/4/3/naming-standards-for-unit-tests.html)
+To be updated
+
+_Note: Tests are configured to output all logs into Debug, and `test-run.log` file._
+
+## API Tests
+
+Project uses [Karate](https://github.com/intuit/karate) to test API.
+
+Before you run them you need to run application locally.
+
+1. Open `karate-tests` VS Code workspace
+  
+  * install recommended extensions
+
+2. Download Karate Standalone using script.
+
+> `.\get-karate.ps1`
+
+3. Install latest Java Runtime.
+
+4. Set Environment variables required to run locally:
+
+> `.\set-dev-envirronment.ps1`
+
+_Note: You might need to restart VS Code in order for variable to take effect_
+
+5. Run all tests:
+
+> `java -jar karate.jar -e dev .`
+
+6. You can use Karate Runner extension to run any particular test as well.
 
 ## Web UI
 
