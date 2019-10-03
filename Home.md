@@ -24,8 +24,8 @@ See [Contribution Guidelines](https://github.com/VolleyManagement/volley-managem
 We try to be effective about documenting our requirements. Here are couple of places which could help you get started with product features:
 
 1. Domain model [diagram](https://miro.com/app/board/o9J_kxWO_dQ=/)
-2. Feature tests (🚧 Link to be Added)
-3. Unit tests (🚧 Link to be Added)
+2. Feature tests in [`unit-tests` folder](https://github.com/VolleyManagement/volley-management/tree/master/tests/unit-tests). Look for `*.feature` files in `VolleyM.Domain.*` projects.
+3. API tests in [`api-tests` folder](https://github.com/VolleyManagement/volley-management/tree/master/tests/api-tests). Look for `*.feature` files.
 
 ## Architecture
 
@@ -34,6 +34,10 @@ We try to be effective about documenting our requirements. Here are couple of pl
 [[Architectural Drivers|Architectural-Drivers]]
 
 [[Solution Architecture|Solution-Architecture]]
+
+## Deployment Configurations
+
+[[Deployment Configurations|Deployment-Configurations]]
 
 ## Suggestions/improvements/bugs in the wiki
 
