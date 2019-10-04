@@ -8,7 +8,11 @@ This page describes all required steps you need to perform to get you up and run
 
 ### API
 
-TBD
+#### Azure Storage
+
+In order to develop against azure storage locally you need to install and download [Azure Storage Emulator](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator).
+
+All connections are configured. You don't need to do anything else.
 
 ### Frontend
 
