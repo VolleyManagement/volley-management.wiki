@@ -1,0 +1,53 @@
+# How To: Create new test
+
+This article will guide you through the process of creating new test project.
+
+## Benefits
+
+We have a set of classes which help to properly instantiate test infrastructure so author of the test can focus test logic.
+
+Features:
+
+- instantiate IoC Container as close to production as possible including all dependency registrations used by system
+
+- pick up all AutoMapper configurations
+
+- detect test target and provide facilities to properly initialize and manage lifecycle of the fixture
+
+## Create Test Project
+
+1. Create regular test project for xUnit
+
+2. Add following references ([example](https://github.com/VolleyManagement/volley-management/pull/447/files#r334984828)) :
+
+  - `SpecFlow`
+  - `SpecFlow.Tools.MsBuild.Generation`
+  - `SpecFlow.xUnit`
+
+  `Version>=3.1.42-beta`
+
+## Create `<Context>StepsBase.cs` class
+
+1. Create base class for all steps: `<Context>StepsBase.cs`.
+2. Inherit from `SpecFlowBindingBase` class. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334988406))
+3. Add OneTimeSetup call. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334990506)).
+  * If you don't need one time setup logic you still need this hook, but line 18 can be omitted.
+4. Add OneTimeTearDown call. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334991936))
+5. Provide `IAssemblyBootstrapper` instances used by your code. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&hide-deleted-files=true#r334993628))
+
+### If you need Integration tests
+
+1. Implement `IOneTimeFixture` interface for each target. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&hide-deleted-files=true#r335005581))
+2. Provide `IOneTimeFixture` instance factory before `base.OneTimeSetup`. ([example (line 18)](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334990506))
+3. If you don't have one time setup logic use empty implementation. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335007390))
+
+## Create feature file
+
+1. Add manually or use VS menu to add new item.
+2. Describe feature using Gherkin.
+
+## Implement steps
+
+1. Right click inside a feature file => `Generate Step Definitions`
+2. Save file
+3. Inherit created class from `<Context>StepsBase`
