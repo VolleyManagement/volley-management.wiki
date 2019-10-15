@@ -24,6 +24,8 @@ Project uses Specflow to run unit and integration tests. In order to run tests y
 
 See instructions [here](https://specflow.org/documentation/Install-IDE-Integration/).
 
+Also see some basic instructions [here](How-To-Create-New-Test);
+
 ### API Tests
 
 Project uses [Karate](https://github.com/intuit/karate) to test API.
