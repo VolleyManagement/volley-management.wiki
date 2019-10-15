@@ -16,7 +16,15 @@ All connections are configured. You don't need to do anything else.
 
 ### Frontend
 
-## API Tests
+## Test Automation
+
+### Unit/Integration tests
+
+Project uses Specflow to run unit and integration tests. In order to run tests you need Specflow extension installed.
+
+See instructions [here](https://specflow.org/documentation/Install-IDE-Integration/).
+
+### API Tests
 
 Project uses [Karate](https://github.com/intuit/karate) to test API.
 
