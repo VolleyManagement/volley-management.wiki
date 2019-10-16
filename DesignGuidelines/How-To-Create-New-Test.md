@@ -57,4 +57,4 @@ Features:
 2. Save file
 3. Inherit created class from `<Context>StepsBase`
 4. Override `BeforeEachScenario` method to set initial state for scenario. ([Example 10](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335286961))
-5. If you need to clean state after each scenario, e.g. clean state after each integration test, you can override `AfterEachSceanrio`. ([Example 10](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335287008))
+5. If you need to clean state after each scenario, e.g. clean state after each integration test, you can override `AfterEachSceanrio`. ([Example 11](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335287008))
