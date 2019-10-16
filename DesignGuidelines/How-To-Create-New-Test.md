@@ -31,14 +31,19 @@ Features:
 1. Create base class for all steps: `<Context>StepsBase.cs`.
 2. Inherit from `SpecFlowBindingBase` class. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334988406))
 3. Add OneTimeSetup call. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334990506)).
-  * If you don't need one time setup logic you still need this hook, but line 18 can be omitted.
+   * If you don't need one time setup logic you still need this hook but line 18 can be omitted.
 4. Add OneTimeTearDown call. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334991936))
 5. Provide `IAssemblyBootstrapper` instances used by your code. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&hide-deleted-files=true#r334993628))
 
+### If you need test fixture for each scenario
+
+1. Implement `ITestFixture` interface for each target. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335288766)).
+2. In `<Context>StepsBase.cs` override `BeforeEachScenario` to instantiate and setup fixture. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335286600))
+
 ### If you need Integration tests
 
-1. Implement `IOneTimeFixture` interface for each target. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&hide-deleted-files=true#r335005581))
-2. Provide `IOneTimeFixture` instance factory before `base.OneTimeSetup`. ([example (line 18)](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334990506))
+1. Implement `IOneTimeTestFixture` interface for each target. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&hide-deleted-files=true#r335005581))
+2. Provide `IOneTimeTestFixture` instance factory before `base.OneTimeSetup`. ([example (line 18)](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs#r334990506))
 3. If you don't have one time setup logic use empty implementation. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335007390))
 
 ## Create feature file
@@ -51,3 +56,5 @@ Features:
 1. Right click inside a feature file => `Generate Step Definitions`
 2. Save file
 3. Inherit created class from `<Context>StepsBase`
+4. Override `BeforeEachScenario` method to set initial state for scenario. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335286961))
+5. If you need to clean state after each scenario, e.g. clean state after each integration test, you can override `AfterEachSceanrio`. ([example](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335287008))
