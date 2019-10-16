@@ -56,5 +56,6 @@ Features:
 1. Right click inside a feature file => `Generate Step Definitions`
 2. Save file
 3. Inherit created class from `<Context>StepsBase`
-4. Override `BeforeEachScenario` method to set initial state for scenario. ([Example 10](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335286961))
-5. If you need to clean state after each scenario, e.g. clean state after each integration test, you can override `AfterEachSceanrio`. ([Example 11](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335287008))
+4. Add `Scope` attribute so SpecFlow won't try to reuse similar step definitions from different features. ([Example 12](https://github.com/VolleyManagement/volley-management/pull/447/files#r335298286))
+5. Override `BeforeEachScenario` method to set initial state for scenario. ([Example 10](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335286961))
+6. If you need to clean state after each scenario, e.g. clean state after each integration test, you can override `AfterEachSceanrio`. ([Example 11](https://github.com/VolleyManagement/volley-management/pull/447/files?file-filters%5B%5D=.cs&file-filters%5B%5D=.yml&hide-deleted-files=true#r335287008))
