@@ -24,7 +24,7 @@ Project uses Specflow to run unit and integration tests. In order to run tests y
 
 See instructions [here](https://specflow.org/documentation/Install-IDE-Integration/).
 
-Also see some basic instructions [here](How-To-Create-New-Test);
+Also see guide on hot to [Write New Test](How-To-Create-New-Test);
 
 ### API Tests
 
