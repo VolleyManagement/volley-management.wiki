@@ -18,13 +18,19 @@ Features:
 
 1. Create regular test project for xUnit
 
-2. Add following references ([Example 1](https://github.com/VolleyManagement/volley-management/pull/447/files#r335293276)) :
+2. Add following references:
 
    - `SpecFlow`
    - `SpecFlow.Tools.MsBuild.Generation`
    - `SpecFlow.xUnit`
 
    `Version>=3.1.42-beta`
+
+   Example:
+   
+   > `<PackageReference Include="SpecFlow" Version="3.1.42-beta" />`<br/>
+   > `<PackageReference Include="SpecFlow.Tools.MsBuild.Generation" Version="3.1.42-beta" />`<br/>
+   > `<PackageReference Include="SpecFlow.xUnit" Version="3.1.42-beta" />`
 
 3. Add `test-config.json` file to provide required configuration. ([Example](https://github.com/VolleyManagement/volley-management/blob/master/tests/unit-tests/VolleyM.Domain.IdentityAndAccess.UnitTests/test-config.json))
 
