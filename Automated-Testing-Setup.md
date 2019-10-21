@@ -16,6 +16,8 @@ _Note: You can skip `filter` parameter as all tests are applicable for unit test
 
 _Note: Tests are configured to output all logs into Debug, and `test-run.log` file._
 
+Checkout [[guide|How-To-Create-New-Test]] on how to write test to leverage project specific test setup.
+
 ## Integration Tests
 
 Integration tests are built on top of the same infrastructure as unit tests use. Given current requirements we can reuse it. Once it grows we will address the difference.
