@@ -3,6 +3,7 @@
 ## Solution Context
 
 [[img_vm_system_context.png]]
+[[img_vm_system_context_legend.png]]
 
 Volley Management system addresses needs of two major consumers.
 
