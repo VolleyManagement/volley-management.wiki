@@ -15,6 +15,7 @@ Other sites might potentially use it the same way.
 ## Solution Decomposition
 
 [[img_vm_container_diagram.png]]
+[[img_vm_container_diagram_legend.png]]
 
 VolleyManagement system consists of three main parts.
 
@@ -35,6 +36,7 @@ It will address [[QA-10|Architectural-Drivers#qa-10-modifiability-system-should-
 ### VolleyManagement.API
 
 [[img_vm_api_component_diagram.png]]
+[[img_vm_api_component_diagram_legend.png]]
 
 Package naming scheme:
 
