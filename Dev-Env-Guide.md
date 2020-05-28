@@ -12,7 +12,15 @@ This page describes all required steps you need to perform to get you up and run
 
 In order to develop against azure storage locally you need to install and download [Azure Storage Emulator](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator).
 
-All connections are configured. You don't need to do anything else.
+All connections are configured.
+
+For the first time use you have to run scripts that would configure Azure Storage into the correct state.
+
+From the root run the following PowerShell script:
+
+``` powershell
+.\dev-env\build-and-run-migrations.ps1
+```
 
 ### Frontend
 
