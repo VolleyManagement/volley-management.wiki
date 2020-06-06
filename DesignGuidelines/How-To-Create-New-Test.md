@@ -292,6 +292,14 @@ public void ScenarioSetup()
 }
 ```
 
+## 7. Add bindings for Events
+
+1. Inherit from `VolleyM.Domain.UnitTests.Framework.EventAssertionsSteps` class. See `VolleyM.Domain.Players.UnitTests.EventAssertionStepsHook` as an example.
+
+2. (Optional) Create required transformations for Event properties that are not supported by SpecFlow.
+
+3. (Optional) Register those transformations in `<Context>StepsBase.cs`. See `VolleyM.Domain.Players.UnitTests.PlayersTestSetup::GetAssemblyTransforms` method as an example.
+
 ## Preventing race conditions during integration tests
 
 During test run scenarios are running in parallel. When you store them in real storage, like Azure Storage, you might run into race condition. That's why it's important to have unique IDs for entities you manipulate during test.
