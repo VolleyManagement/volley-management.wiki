@@ -1,4 +1,4 @@
-# Repository Design
+# Repository Design (outdated)
 
 Most common repository should have 3 methods `Add`, `Update` and `Remove`.
 
